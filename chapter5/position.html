@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+
+    <style>
+        div {
+            border: 3px solid black;
+            display: inline-block;
+        }
+
+        .container {
+            margin: 40px;
+            width: 800px;
+            height: 1000px;
+            /* 부모요소 중 res, abs, fix 존재x => body 기준 / 존재o => 가까운 부모 기준 */
+            /* position: relative; */
+        }
+
+        .box1 {
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+            /* z축 값(어떤 요소를 앞으로 보낼것인지) */
+            z-index: 2;
+            background-color: firebrick;
+            /* 기존 위치 기준으로 위로부터 100px, 왼쪽으로부터 100px 이동 */
+            position: relative;
+            top: 100px;
+            left: 100px;
+        }
+
+        .box2 {
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+            z-index: 3;
+            background-color: cornflowerblue;
+            position: absolute;
+            top: 100px;
+            left: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1"></div>
+        <div class="box2"></div>
+    </div>
+</body>
+</html>

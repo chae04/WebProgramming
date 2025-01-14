@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>threeNumber</title>
+
+    <!-- 세 개의 정수를 입력받아, 그 수들의 최대값과 최소값, 합계와 평균을 구해보자. -->
+    <script>
+        var a = prompt('정수a를 입력하세요.');
+        var b = prompt('정수b를 입력하세요.');
+        var c = prompt('정수c를 입력하세요.');
+
+        var max, min;
+
+        // 최대값 구하기
+        if (a > b) {
+            if (a > c) max = a;
+            else max = c;
+        }
+        else {
+            if (b > c) max = b;
+            else max = c;
+        }
+
+        // 최소값 구하기
+        if (a > b) {
+            if (b > c) min = c;
+            else min = b;
+        }
+        else {
+            if (a > c) min = c;
+            else min = a;
+        }
+
+        alert('max = ' + max + '\nmin = ' + min);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

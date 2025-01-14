@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background</title>
+
+    <style>
+        body {
+            /* 명시적으로 작성 */
+            /* background-color: #e7e7e8;
+            background-image: url('BackgroundFront.png'), url('BackgroundBack.png');
+            background-size:100% 100px;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: bottom; */
+
+            /* 한줄로 작성(먼저 나오는게 user쪽에 가까움) */
+            background: url('BackgroundFront.png') bottom / 100% no-repeat fixed,
+            url('BackgroundBack.png') bottom / 100% no-repeat fixed #e7e7e8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Lorem ipsum dolor sit amet</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium deleniti nihil dicta ad earum architecto, ducimus quod nam maiores, quia deserunt asperiores temporibus vero quas tempora id velit delectus distinctio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium deleniti nihil dicta ad earum architecto, ducimus quod nam maiores, quia deserunt asperiores temporibus vero quas tempora id velit delectus distinctio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium deleniti nihil dicta ad earum architecto, ducimus quod nam maiores, quia deserunt asperiores temporibus vero quas tempora id velit delectus distinctio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium deleniti nihil dicta ad earum architecto, ducimus quod nam maiores, quia deserunt asperiores temporibus vero quas tempora id velit delectus distinctio.</p>
+</body>
+</html>

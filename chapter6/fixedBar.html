@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fixedBar</title>
+
+    <style>
+        .container {
+            margin-top: 50px;
+            margin-left: 50px;
+        }
+
+        .topBar {
+            background-color: red;
+            position: fixed;
+            height: 50px;
+            left: 0;
+            top: 0;
+            right: 0;
+            /* 투명도(0이면 완전 투명) */
+            opacity: 0.3;
+        }
+
+        .leftBar {
+            background-color: blue;
+            position: fixed;
+            width: 50px;
+            left: 0;
+            top: 50px;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="topBar"></div>
+    <div class="leftBar"></div>
+    <div class="container">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo eaque aliquid officiis commodi, quasi distinctio voluptatum deleniti aliquam dolorem odio. Expedita doloribus omnis alias accusamus eos beatae libero delectus aliquid.</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Praesentium recusandae delectus nemo a est iste, officia, id accusamus itaque deleniti veniam voluptatem dolore nam voluptates odit, ipsa laboriosam? Eaque, officiis.</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem pariatur quod voluptates ea nobis aut aliquam voluptate mollitia hic? Similique veritatis mollitia fugit aliquid, maxime dolore molestiae omnis molestias numquam?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut amet necessitatibus voluptatibus voluptatem doloribus recusandae obcaecati reprehenderit reiciendis, quae consectetur perspiciatis? Eligendi, ipsum nulla corrupti laboriosam asperiores officiis commodi unde.</p>
+    </div>
+</body>
+</html>

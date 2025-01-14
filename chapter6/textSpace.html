@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>textSpace</title>
+
+    <style>
+
+        h1, p {
+            width: 300px;
+        }
+
+        .ellipsis {
+            /* 줄바꿈X */
+            white-space: nowrap;
+            /* 밖으로 나갔을 때의 처리 방안 */
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .ellipsis:active {
+            white-space: unset;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="ellipsis">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</h1>
+    <p class="ellipsis">Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+</body>
+</html>

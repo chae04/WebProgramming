@@ -1,0 +1,6 @@
+/* 기본적으로 screen이기 때문에 @media screen은 굳이 안써도 됨 */
+@media screen {
+    body {
+        background-color: brown;
+    }
+}
