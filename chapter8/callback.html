@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>callback</title>
+
+    <script>
+        // case1: 매개변수로 함수 전달
+        function callTenTimes(callback) {
+            for (var i = 0; i < 10; i++) {
+                callback();
+            }
+        }
+
+        var callback = function() {
+            alert('함수 호출');
+        }
+
+        callTenTimes(callback);
+
+        // case2: 근데 이렇게 해도 되는데 매개변수로 전달하는 이유가 뭐지
+        // function callTenTimes() {
+        //     for (var i = 0; i < 10; i++) {
+        //         callback();
+        //     }
+        // }
+
+        // function callback() {
+        //     alert('함수 호출');
+        // }
+
+        // callTenTimes();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
