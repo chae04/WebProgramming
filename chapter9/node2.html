@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>node2</title>
+</head>
+<body>
+    <div id="container">
+        <h1>DOM을 공부합시다</h1>
+        <a href="#" onclick="addContents(); this.onclick='';">더보기</a>
+        <a href="#" onclick="deleteInfo(); this.onclick='';">닫기</a>
+        <div id="info"></div>
+    </div>
+
+    <script>
+        function addContents() {
+            var newP = document.createElement('p');
+            var txtNode = document.createTextNode('DOM은 document object model의 줄임말입니다.');
+            newP.appendChild(txtNode);
+
+            var newImg = document.createElement('img');
+            var srcNode = document.createAttribute('src');
+            var altNode = document.createAttribute('alt');
+            srcNode.value = 'image.png';
+            altNode.value = '돔 트리 예제 이미지';
+            newImg.setAttributeNode(srcNode);
+            newImg.setAttributeNode(altNode);
+
+            document.getElementById('info').appendChild(newP);
+            document.getElementById('info').appendChild(newImg);
+        }
+
+        function deleteInfo() {
+            var infoDiv = document.getElementById('info');
+            var parent = infoDiv.parentNode;
+            parent.removeChild(infoDiv);
+        }
+    </script>
+</body>
+</html>
