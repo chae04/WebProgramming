@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>domBody</title>
+
+    <script>
+        // 이벤트 연결
+        window.onload = function() {
+            // 속성 지정
+            document.body.setAttribute('data-custom', 'value');
+
+            // 속성 추출
+            var dataCustom = document.body.getAttribute('data-custom');
+            alert(dataCustom);
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>style1</title>
+
+    <style>
+        /* case2: css 함수로 그라데이션 표현 */
+        /* div {
+            height: 500px;
+            background: linear-gradient(0, black, blue);
+        } */
+    </style>
+
+    <script>
+        // 이벤트 연결
+        window.onload = function() {
+            // 문서 객체 추가
+            var output = '';
+            for(var i = 0; i < 256; i++) {
+                output += '<div></div>';
+            }
+            document.body.innerHTML = output;
+
+            // 문서 객체 선택
+            var divs = document.querySelectorAll('div');
+            for(var i = 0; i < divs.length; i++) {
+                // 변수 선언
+                var div = divs[i];
+
+                // 스타일 적용
+                div.style.height = '2px';
+                div.style.background = 'rgb(' + i + ',' + i + ',' + i + ')';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div></div>
+</body>
+</html>
