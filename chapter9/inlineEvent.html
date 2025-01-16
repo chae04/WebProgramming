@@ -4,8 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>inlineEvent</title>
+    <script>
+        window.onload = function() {
+            var button = document.getElementById('button');
+            button.onclick = function() {
+                alert('click');
+            }
+        }
+    </script>
 </head>
 <body>
-    <button onclick="alert('click')">버튼</button>
+    <button id="button">버튼</button>
 </body>
 </html>
