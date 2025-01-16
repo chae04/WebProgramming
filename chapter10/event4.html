@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event4</title>
+</head>
+<body>
+    <p>text-1</p>
+    <p>text-2</p>
+    <p>text-3</p>
+
+    <script>
+        const pEls = document.querySelectorAll('p');
+        pEls.forEach((el) => {
+            // case1: this
+            // el.addEventListener('click', function() {
+            //     console.log(this);
+            //     if(this.style.color === 'red') 
+            //         this.style.color = 'black';
+            //     else
+            //         this.style.color = 'red';
+            // });
+
+            // case2 (권장)
+            el.addEventListener('click', function(e) {
+                console.log(e.target);
+                if(e.target.style.color == 'red')
+                    e.target.style.color = 'black';
+                else
+                    e.target.style.color = 'red';
+            });
+        });
+    </script>
+</body>
+</html>

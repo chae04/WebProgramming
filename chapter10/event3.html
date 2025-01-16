@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event3</title>
+</head>
+<body>
+    <form>
+        <input type="text">
+    </form>
+    <script>
+        const inputE1 = document.querySelector('input');
+        inputE1.addEventListener('keyup', function(e) {
+            let prev = e.target.value;
+            e.target.value = prev.toUpperCase();
+        })
+    </script>
+</body>
+</html>
