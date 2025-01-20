@@ -7,3 +7,10 @@ td {
     border-bottom: 1px solid black;
     padding: 5px;
 }
+
+#header {
+    height: 100px;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: flex-end;
+}
