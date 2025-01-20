@@ -1,5 +1,5 @@
 * {
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
 }
 
@@ -13,4 +13,25 @@ td {
     background-color: cadetblue;
     display: flex;
     justify-content: flex-end;
+}
+
+#header > a {
+    margin: auto 30px;
+    font-size: 18px;
+}
+
+#listTable {
+    border: 1px solid black;
+    margin: 20px auto;
+    width: 100%;
+}
+
+#container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+#listTitle {
+    font-size: 30px;
+    background-color:cornflowerblue;
 }

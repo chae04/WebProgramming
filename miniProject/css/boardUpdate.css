@@ -1,16 +1,23 @@
 * {
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
+}
+
+#header {
+    height: 100px;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: flex-end;
 }
 
 #title, #boardId , #writer{
     display: inline-block;
 }
 
-body {
+/* body {
     width: 80%;
     border: 1px solid black;
-}
+} */
 
 #title {
     width: 60%;

@@ -23,6 +23,6 @@ window.onload = async function() {
         boardList += `</tr>`;
     }
 
-    const boardTable = document.getElementById('boardTable');
-    boardTable.innerHTML += boardList;
+    const listTable = document.getElementById('listTable');
+    listTable.innerHTML += boardList;
 }
