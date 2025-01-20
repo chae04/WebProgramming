@@ -16,12 +16,29 @@ const postBoard = (requestData) => {
     });
 };
 
-window.onload = async function() {
-    const dummyData = {
-        title: '테스트 글제목1',
-        content: '테스트 글내용1',
-        writer: '테스트 작성자1'
-    }
+//게시물 상세 조회 함수
+const getBoardDtl = async (boardId) => {
+    return fetch(`${API_URL}/${boardId}`)
+      .then((response) => response.json())
+      .catch((error) => {
+        console.error("게시물 상세 조회 Error: ", error);
+        alert("게시물 상세 조회 중 요류가 발생했습니다.");
+    });
+};
 
-    postBoard(dummyData);
+window.onload = async function() {
+    
+    // 등록버튼 클릭
+    regBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        const newData = {
+            title: document.getElementById('title').value,
+            content: document.getElementById('content').value,
+            writer: document.getElementById('writer').value
+        }
+
+        postBoard(newData);
+        window.location.href = `./boardList.html`;
+    })
 }

@@ -1,4 +1,6 @@
 const API_URL = "http://localhost:8080/board";
+const params = new URLSearchParams(window.location.search);
+const boardNum = params.get('id');
 
 //게시물 상세 조회 함수
 const getBoardDtl = async (boardId) => {
@@ -23,8 +25,33 @@ const deleteBoard = (boardId) => {
 };
 
 window.onload = async function() {
-    const data = await getBoardDtl(2);
-    console.log(data);
+    const data = await getBoardDtl(boardNum);
 
-    deleteBoard(2);
+    const title = document.getElementById('title');
+    title.innerHTML += data.title;
+
+    const content = document.getElementById('content');
+    content.innerHTML += data.content;
+    
+    const boardId = document.getElementById('boardId');
+    boardId.innerHTML += data.boardId;
+
+    const writer = document.getElementById('writer');
+    writer.innerHTML += data.writer;
+
+    // 수정버튼 클릭
+    editBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        window.location.href = `./boardUpdate.html?id=${data.boardId}`;
+    })
+
+    // 삭제버튼 클릭
+    delBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        deleteBoard(boardNum);
+        window.location.href = `./boardList.html`;
+    })
+
 }

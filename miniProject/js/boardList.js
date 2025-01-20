@@ -13,4 +13,16 @@ const getBorads = async () => {
 window.onload = async function() {
     const data = await getBorads();
     console.log(data);
+    let boardList = '';
+
+    for (var i = 0; i < data.length; i++) {
+        boardList += '<tr>';
+        boardList += `<td>${data[i].boardId}</td>`;
+        boardList += `<td><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
+        boardList += `<td>${data[i].writer}</td>`;
+        boardList += `</tr>`;
+    }
+
+    const boardTable = document.getElementById('boardTable');
+    boardTable.innerHTML += boardList;
 }
