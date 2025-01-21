@@ -30,7 +30,7 @@ window.onload = async function() {
 
         // 페이지 이동 바 생성
         if (i%10 == 0) {
-            pageNumBar.innerHTML += `<a href=#>${i/10 + 1}</a>`
+            pageNumBar.innerHTML += `<a href=#${i/10+1}>${i/10 + 1}</a>`
         }
     }
 
