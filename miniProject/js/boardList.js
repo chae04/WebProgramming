@@ -21,7 +21,7 @@ window.onload = async function() {
         boardList = ''; // 초기화
         boardList += '<tr>';
         boardList += `<td class="boardId">${data[i].boardId}</td>`;
-        boardList += `<td><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
+        boardList += `<td id="titleText"><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
         boardList += `<td class="writer">${data[i].writer}</td>`;
         boardList += `<td class="regDate">${data[i].regDate}</td>`;
         boardList += `<td class="views">${data[i].views}</td>`
@@ -39,7 +39,5 @@ window.onload = async function() {
     for (var i = 0; i < data.length; i++) {
         listTable.innerHTML += arr[i];
     }
-    
 
-    
 }
