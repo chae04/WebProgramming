@@ -44,6 +44,14 @@ window.onload = async function() {
     }
   })
 
+  // 작성자 최대 길이 제한
+  writer.addEventListener("input", function() {
+    if (writer.value.length > 10) {
+      alert("이름은 최대 10자까지 입력할 수 있습니다.");
+      writer.value = writer.value.slice(0, 10);
+    }
+  })
+
   // 등록버튼 클릭
   regBtn.addEventListener('click', function(e) {
     e.preventDefault();
@@ -55,6 +63,10 @@ window.onload = async function() {
     }
     if (content.value.length < 2) {
       alert('내용은 2자 이상 입력해주세요.');
+      return;
+    }
+    if (writer.value.length < 1) {
+      alert('이름을 입력해주세요.');
       return;
     }
 

@@ -44,9 +44,6 @@ window.onload = async function() {
 
   const content = document.getElementById('content');
   content.innerHTML += data.content;
-  
-  
-
 
   // 수정버튼 클릭
   editBtn.addEventListener('click', function(e) {
