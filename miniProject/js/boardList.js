@@ -17,9 +17,11 @@ window.onload = async function() {
 
     for (var i = 0; i < data.length; i++) {
         boardList += '<tr>';
-        boardList += `<td>${data[i].boardId}</td>`;
+        boardList += `<td class="boardId">${data[i].boardId}</td>`;
         boardList += `<td><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
-        boardList += `<td>${data[i].writer}</td>`;
+        boardList += `<td class="writer">${data[i].writer}</td>`;
+        boardList += `<td class="regDate">${data[i].regDate}</td>`;
+        boardList += `<td class="views">${data[i].views}</td>`
         boardList += `</tr>`;
     }
 

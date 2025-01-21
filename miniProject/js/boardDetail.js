@@ -4,54 +4,62 @@ const boardNum = params.get('id');
 
 //게시물 상세 조회 함수
 const getBoardDtl = async (boardId) => {
-    return fetch(`${API_URL}/${boardId}`)
-      .then((response) => response.json())
-      .catch((error) => {
-        console.error("게시물 상세 조회 Error: ", error);
-        alert("게시물 상세 조회 중 요류가 발생했습니다.");
-    });
+  return fetch(`${API_URL}/${boardId}`)
+    .then((response) => response.json())
+    .catch((error) => {
+      console.error("게시물 상세 조회 Error: ", error);
+      alert("게시물 상세 조회 중 요류가 발생했습니다.");
+  });
 };
 
 //게시물 삭제 함수
 const deleteBoard = (boardId) => {
-    fetch(`${API_URL}/${boardId}`, {
-      method: "DELETE",
-    })
-      .then((response) => response.json())
-      .catch((error) => {
-        console.error("게시물 삭제 Error: ", error);
-        alert("게시물 삭제 중 오류가 발생했습니다.");
-    });
+  fetch(`${API_URL}/${boardId}`, {
+    method: "DELETE",
+  })
+    .then((response) => response.json())
+    .catch((error) => {
+      console.error("게시물 삭제 Error: ", error);
+      alert("게시물 삭제 중 오류가 발생했습니다.");
+  });
 };
 
 window.onload = async function() {
-    const data = await getBoardDtl(boardNum);
+  const data = await getBoardDtl(boardNum);
 
-    const title = document.getElementById('title');
-    title.innerHTML += data.title;
+  const title = document.getElementById('title');
+  title.innerHTML += data.title;
+  
+  const writer = document.getElementById('writer');
+  writer.innerHTML += data.writer;
 
-    const content = document.getElementById('content');
-    content.innerHTML += data.content;
-    
-    const boardId = document.getElementById('boardId');
-    boardId.innerHTML += data.boardId;
+  const views = document.getElementById('views');
+  views.innerHTML += data.views;
 
-    const writer = document.getElementById('writer');
-    writer.innerHTML += data.writer;
+  const regDate = document.getElementById('regDate');
+  regDate.innerHTML += data.regDate;
 
-    // 수정버튼 클릭
-    editBtn.addEventListener('click', function(e) {
-        e.preventDefault();
+  const modDate = document.getElementById('modDate');
+  modDate.innerHTML += data.modDate;
 
-        window.location.href = `./boardUpdate.html?id=${data.boardId}`;
-    })
+  const content = document.getElementById('content');
+  content.innerHTML += data.content;
+  
+  
 
-    // 삭제버튼 클릭
-    delBtn.addEventListener('click', function(e) {
-        e.preventDefault();
 
-        deleteBoard(boardNum);
-        window.location.href = `./boardList.html`;
-    })
+  // 수정버튼 클릭
+  editBtn.addEventListener('click', function(e) {
+    e.preventDefault();
 
+    window.location.href = `./boardUpdate.html?id=${data.boardId}`;
+  })
+
+  // 삭제버튼 클릭
+  delBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+
+    deleteBoard(boardNum);
+    window.location.href = `./boardList.html`;
+  })
 }

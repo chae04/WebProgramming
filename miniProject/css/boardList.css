@@ -3,14 +3,19 @@
     padding: 0;
 }
 
-td {
-    border-bottom: 1px solid black;
+table, th, td {
+    border-bottom: 1px solid rgb(184, 184, 184);
+    border-collapse: collapse;
     padding: 5px;
+}
+
+thead {
+    border-top: 1px solid gray;
 }
 
 #header {
     height: 100px;
-    background-color: cadetblue;
+    background-color: rgb(236, 236, 236);
     display: flex;
     justify-content: flex-end;
 }
@@ -21,7 +26,6 @@ td {
 }
 
 #listTable {
-    border: 1px solid black;
     margin: 20px auto;
     width: 100%;
 }
@@ -33,5 +37,30 @@ td {
 
 #listTitle {
     font-size: 30px;
-    background-color:cornflowerblue;
+    font-weight: bold;
+    padding: 10px 30px;
+}
+
+.boardId {
+    width: 5%;
+    text-align: center;
+}
+
+#title {
+    width: 60%;
+}
+
+.writer {
+    width: 20%;
+    text-align: left;
+}
+
+.regDate {
+    width: 10%;
+    text-align: center;
+}
+
+.views {
+    width: 5%;
+    text-align: center;
 }

@@ -14,10 +14,12 @@
         <a href="boardForm.html">글쓰기</a>
     </div>
     <form>
-        <label>제목 <input type="text" id="title"></label> <br>
-        <label>내용 <textarea type="text" id="content" rows="5", cols="30"></textarea></label> <br>
-        <label>작성자 <input type="text" id="writer"></label> <br>
-        <button id="regBtn">등록</button>
+        <input type="text" id="title" placeholder="제목을 입력하세요.">
+        <textarea type="text" id="content" placeholder="내용을 입력하세요." rows="30"></textarea> <br>
+        <div id="buttonBar">
+            <label>작성자 <input type="text" id="writer"></label>
+            <button id="regBtn">등록</button>
+        </div>
     </form>
 </body>
 </html> 

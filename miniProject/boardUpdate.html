@@ -14,14 +14,14 @@
         <a href="boardForm.html">글쓰기</a>
     </div>
     <form>
-        <label>제목 <input type="text" id="title"></label>
-        <p id="boardId">글 번호: </p>
-        <p id="writer">작성자: </p>
-        <p>내용</p>
-        <textarea id="content" rows="5" cols="50"></textarea>
+        <input type="text" id="title" maxlength="50" minlength="2">
+        <textarea id="content" rows="30"></textarea>
+        <p id="textLength"></p>
+
+        <div id="buttonBar">
+            <button id="saveBtn">저장</button>
+        </div>
     </form>
-    <div>
-        <button id="saveBtn">저장</button>
-    </div>
+    
 </body>
 </html>
