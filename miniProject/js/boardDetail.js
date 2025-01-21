@@ -56,7 +56,13 @@ window.onload = async function() {
   delBtn.addEventListener('click', function(e) {
     e.preventDefault();
 
-    deleteBoard(boardNum);
-    window.location.href = `./boardList.html`;
+    if (confirm('삭제하시겠습니까?') == true) {
+      deleteBoard(boardNum);
+      window.location.href = `./boardList.html`;
+    }
+    else {
+      return false;
+    }
+    
   })
 }
