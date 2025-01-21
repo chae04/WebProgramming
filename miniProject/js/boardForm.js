@@ -79,4 +79,11 @@ window.onload = async function() {
     postBoard(newData);
     window.location.href = `./boardList.html`;
   })
+
+  // 돌아가기버튼 클릭
+  returnBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+
+    window.location.href = `./boardList.html`;
+  })
 }

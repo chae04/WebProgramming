@@ -64,3 +64,12 @@ thead {
     width: 5%;
     text-align: center;
 }
+
+#pageNumBar {
+    display: flex;
+    justify-content: center;
+}
+
+#pageNumBar > a {
+    padding: 0 10px;
+}
