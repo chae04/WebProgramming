@@ -63,6 +63,12 @@ window.onload = async function() {
     else {
       return false;
     }
-    
+  })
+
+  // 돌아가기버튼 클릭
+  returnBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+
+    window.location.href = `./boardList.html`;
   })
 }

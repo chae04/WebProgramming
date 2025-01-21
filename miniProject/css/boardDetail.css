@@ -63,7 +63,7 @@ button {
     height: 30px;
 }
 
-#editBtn {
+#editBtn, #returnBtn{
     margin-right: 10px;
 }
 

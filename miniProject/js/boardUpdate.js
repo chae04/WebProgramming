@@ -76,4 +76,11 @@ window.onload = async function() {
     updateBoard(boardNum, updateData);
     window.location.href = `./boardDetail.html?id=${data.boardId}`;
   })
+
+  // 돌아가기버튼 클릭
+  returnBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+
+    window.location.href = `./boardDetail.html?id=${data.boardId}`;
+  })
 }
