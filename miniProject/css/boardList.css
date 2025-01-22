@@ -90,5 +90,24 @@ button {
     width: 30px;
     color: black;
     border: none;
-    border-radius: 3px;
+}
+
+button:hover {
+    background-color: rgb(78, 136, 241);
+    color: white;
+}
+
+button:focus {
+    background-color: rgb(78, 136, 241);
+    color: white;
+}
+
+button:active {
+    background-color: rgb(78, 136, 241);
+    color: white;
+}
+
+.changeColor {
+    background-color: rgb(78, 136, 241);
+    color: white;
 }

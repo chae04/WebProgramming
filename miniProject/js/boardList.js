@@ -1,4 +1,7 @@
 const API_URL = "http://localhost:8080/board";
+let curPageNum = 1;
+let arr = [];   // 게시물 정보 저장할 배열
+let dataLength; // 저장된 데이터 길이
 
 //게시물 목록 조회 함수
 const getBorads = async () => {
@@ -12,14 +15,14 @@ const getBorads = async () => {
 
 window.onload = async function() {
     const data = await getBorads();
+    dataLength = data.length;
     console.log(data);
     let boardList = '';
-    let arr = [];
     const pageNumBar = document.getElementById('pageNumBar');
 
     for (var i = 0; i < data.length; i++) {
         boardList = ''; // 초기화
-        boardList += '<tr>';
+        boardList += '<tr class="post">';
         boardList += `<td class="boardId">${data[i].boardId}</td>`;
         boardList += `<td id="titleText"><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
         boardList += `<td class="writer">${data[i].writer}</td>`;
@@ -30,14 +33,41 @@ window.onload = async function() {
 
         // 페이지 이동 바 생성
         if (i%10 == 0) {
-            pageNumBar.innerHTML += `<button class="pageNum">${i/10 + 1}</button>`
+            pageNumBar.innerHTML += `<button class="pageNum" id="page${i/10 + 1}"onClick="reply_click(${i/10 + 1})">${i/10 + 1}</button>`
         }
     }
 
+    // 현재 페이지 번호 표시
+    btnId = document.getElementById('page' + curPageNum);    // 이동 후 페이지 버튼ID
+    btnId.classList.add('changeColor'); // 클래스 추가
+
     // 화면에 목록 출력
-    const listTable = document.getElementById('listTable');
-    for (var i = 0; i < data.length; i++) {
-        listTable.innerHTML += arr[i];
+    const tableBody = document.getElementById('tableBody');
+    for (var i = 0; i < 10; i++) {
+        if (i >= dataLength) break;
+        tableBody.innerHTML += arr[i];
     }
 
+}
+
+function reply_click(clicked_id) {
+    let cnt = 0;
+    
+    let btnId = document.getElementById('page' + curPageNum); // 이동 전 페이지 버튼ID
+    btnId.classList.remove('changeColor');  // 클래스 제거
+    
+    curPageNum = clicked_id;    // 이동 후 페이지번호 저장
+
+    btnId = document.getElementById('page' + curPageNum);    // 이동 후 페이지 버튼ID
+    btnId.classList.add('changeColor'); // 클래스 추가
+
+    // 화면에 목록 출력
+    tableBody.innerHTML = '';   // 기존에 출력되어 있던 리스트 삭제
+    i = (curPageNum-1)*10;
+    while (cnt < 10) {  // 한 화면에 게시물 10개만 출력
+        if (i >= dataLength) return;    // i가 데이터 길이를 넘어가면 출력끝
+        tableBody.innerHTML += arr[i];
+        i++;
+        cnt++;
+    }
 }
