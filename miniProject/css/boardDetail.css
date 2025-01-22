@@ -54,6 +54,7 @@ a {
     box-sizing: border-box;
     background-color:rgb(233, 232, 232);
     border-radius: 10px;
+    white-space: pre;
 }
 
 #buttonBar {
