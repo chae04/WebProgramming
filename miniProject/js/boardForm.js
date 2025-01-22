@@ -77,6 +77,7 @@ window.onload = async function() {
     }
 
     postBoard(newData);
+    alert('게시물이 등록되었습니다.');
     window.location.href = `./boardList.html`;
   })
 

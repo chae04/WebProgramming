@@ -74,6 +74,7 @@ window.onload = async function() {
     }
 
     updateBoard(boardNum, updateData);
+    alert('게시물이 수정되었습니다.');
     window.location.href = `./boardDetail.html?id=${data.boardId}`;
   })
 

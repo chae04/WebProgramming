@@ -26,13 +26,15 @@ a {
     font-size: 1.5em;
     border-radius: 10px;
     padding: 15px;
+    border: 2px solid gray;
 }
 
 #writer {
-    width: 100%;
+    width: 75%;
     box-sizing: border-box;
     border-radius: 10px;
     padding: 10px;  
+    border: 2px solid gray;
 }
 
 #content {
@@ -40,8 +42,14 @@ a {
     margin: 20px auto;
     padding: 20px;
     box-sizing: border-box;
-    background-color:rgb(233, 232, 232);
+    background-color:white;
+    border: 2px solid gray;
     border-radius: 10px;
+}
+
+#footer {
+    display: flex;
+    justify-content: space-between;
 }
 
 form {
@@ -50,19 +58,16 @@ form {
     padding: 30px;
     border: 2px solid rgb(189, 189, 189);
     border-radius: 20px;
+    box-shadow: 3px 3px 5px gray;
 }
 
-#footer {
-    display: flex;
-    justify-content: space-between;
-}
-
-#regBtn, #returnBtn {
+button {
     width: 100px;
     height: 30px;
     margin: auto 0;
     background-color: rgb(98, 98, 216);
     color: white;
     border: none;
+    box-shadow: 3px 3px rgba(67, 67, 148, 0.74);
     border-radius: 10px;
 }

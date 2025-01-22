@@ -70,6 +70,7 @@ button {
     color: white;
     border: none;
     border-radius: 10px;
+    box-shadow: 3px 3px rgba(67, 67, 148, 0.74);
 }
 
 #editBtn, #returnBtn{

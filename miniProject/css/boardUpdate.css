@@ -25,6 +25,7 @@ a {
     box-sizing: border-box;
     font-size: 2em;
     padding: 10px;
+    border: 2px solid gray;
     border-radius: 10px;
 }
 
@@ -33,7 +34,8 @@ a {
     margin: 20px auto;
     padding: 20px;
     box-sizing: border-box;
-    background-color:rgb(233, 232, 232);
+    background-color:white;
+    border: 2px solid gray;
     border-radius: 10px;
 }
 
@@ -58,5 +60,6 @@ button {
     background-color: rgb(98, 98, 216);
     color: white;
     border: none;
+    box-shadow: 3px 3px rgba(67, 67, 148, 0.74);
     border-radius: 10px;
 }
