@@ -50,9 +50,7 @@ window.onload = async function() {
 
 }
 
-function reply_click(clicked_id) {
-    let cnt = 0;
-    
+function reply_click(clicked_id) {    
     let btnId = document.getElementById('page' + curPageNum); // 이동 전 페이지 버튼ID
     btnId.classList.remove('changeColor');  // 클래스 제거
     
@@ -64,10 +62,9 @@ function reply_click(clicked_id) {
     // 화면에 목록 출력
     tableBody.innerHTML = '';   // 기존에 출력되어 있던 게시물 리스트 삭제
     i = (curPageNum-1)*10;
-    while (cnt < 10) {  // 한 화면에 게시물 10개만 출력
+    for (var cnt = 0; cnt < 10; cnt++) {  // 한 화면에 게시물 10개만 출력
         if (i >= dataLength) return;    // i가 데이터 길이를 넘어가면 출력끝
         tableBody.innerHTML += arr[i];
         i++;
-        cnt++;
     }
 }
