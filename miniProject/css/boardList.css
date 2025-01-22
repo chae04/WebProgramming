@@ -97,16 +97,6 @@ button:hover {
     color: white;
 }
 
-button:focus {
-    background-color: rgb(78, 136, 241);
-    color: white;
-}
-
-button:active {
-    background-color: rgb(78, 136, 241);
-    color: white;
-}
-
 .changeColor {
     background-color: rgb(78, 136, 241);
     color: white;

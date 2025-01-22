@@ -62,7 +62,7 @@ function reply_click(clicked_id) {
     btnId.classList.add('changeColor'); // 클래스 추가
 
     // 화면에 목록 출력
-    tableBody.innerHTML = '';   // 기존에 출력되어 있던 리스트 삭제
+    tableBody.innerHTML = '';   // 기존에 출력되어 있던 게시물 리스트 삭제
     i = (curPageNum-1)*10;
     while (cnt < 10) {  // 한 화면에 게시물 10개만 출력
         if (i >= dataLength) return;    // i가 데이터 길이를 넘어가면 출력끝
