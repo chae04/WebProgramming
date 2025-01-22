@@ -74,16 +74,21 @@ thead {
     text-align: center;
 }
 
+#titleText {
+    color:rgb(78, 136, 241);
+}
+
 #pageNumBar {
     display: flex;
     justify-content: center;
-    margin: 40px;
+    margin: 30px;
 }
 
-#pageNumBar > a {
-    padding: 0 10px;
-}
-
-#titleText {
-    color:rgb(78, 136, 241);
+button {
+    padding: 5px;
+    margin: 5px;
+    width: 30px;
+    color: black;
+    border: none;
+    border-radius: 3px;
 }
