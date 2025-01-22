@@ -61,4 +61,8 @@ form {
     width: 100px;
     height: 30px;
     margin: auto 0;
+    background-color: rgb(98, 98, 216);
+    color: white;
+    border: none;
+    border-radius: 10px;
 }

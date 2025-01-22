@@ -66,6 +66,10 @@ a {
 button {
     width: 100px;
     height: 30px;
+    background-color: rgb(98, 98, 216);
+    color: white;
+    border: none;
+    border-radius: 10px;
 }
 
 #editBtn, #returnBtn{

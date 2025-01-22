@@ -25,6 +25,7 @@ a {
     box-sizing: border-box;
     font-size: 2em;
     padding: 10px;
+    border-radius: 10px;
 }
 
 #content {
@@ -54,4 +55,8 @@ button {
     width: 100px;
     height: 30px;
     margin-right: 10px;
+    background-color: rgb(98, 98, 216);
+    color: white;
+    border: none;
+    border-radius: 10px;
 }
