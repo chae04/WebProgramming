@@ -38,6 +38,7 @@ thead {
     padding: 0 20px;
     display: flex;
     justify-content: right;
+    border-bottom: 2px solid rgb(187, 187, 187);
 }
 
 #header > a {
