@@ -41,6 +41,7 @@ window.onload = async function() {
   regDate.innerHTML += data.regDate;
 
   const modDate = document.getElementById('modDate');
+  if (data.modDate == null) data.modDate = '';  // 수정일이 없으면 빈문자열
   modDate.innerHTML += data.modDate;
 
   const content = document.getElementById('content');
