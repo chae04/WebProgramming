@@ -52,7 +52,7 @@ window.onload = async function() {
     e.preventDefault();
 
     window.location.href = `./boardUpdate.html?id=${data.boardId}`;
-  })
+  });
 
   // 삭제버튼 클릭
   delBtn.addEventListener('click', function(e) {
@@ -65,12 +65,12 @@ window.onload = async function() {
     else {
       return false;
     }
-  })
+  });
 
   // 돌아가기버튼 클릭
   returnBtn.addEventListener('click', function(e) {
     e.preventDefault();
 
     window.location.href = `./boardList.html`;
-  })
+  });
 }

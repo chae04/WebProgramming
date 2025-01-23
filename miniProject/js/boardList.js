@@ -33,7 +33,7 @@ window.onload = async function() {
 
         // 페이지 이동 바 생성 (한 페이지에 게시물 10개씩)
         if (i%10 == 0) {
-            pageNumBar.innerHTML += `<button class="pageNum" id="page${i/10 + 1}"onClick="reply_click(${i/10 + 1})">${i/10 + 1}</button>`
+            pageNumBar.innerHTML += `<button class="pageNum" id="page${i/10 + 1}"onClick="reply_click(${i/10 + 1})">${i/10 + 1}</button>`;
         }
     }
 
@@ -46,7 +46,7 @@ window.onload = async function() {
     for (var i = 0; i < 10; i++) {
         if (i >= dataLength) break;
         tableBody.innerHTML += arr[i];
-    }
+    };
 
 }
 

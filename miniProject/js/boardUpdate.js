@@ -71,7 +71,7 @@ window.onload = async function() {
     const updateData = {
         title: document.getElementById('title').value,
         content: document.getElementById('content').value
-    }
+    };
 
     updateBoard(boardNum, updateData);
     alert('게시물이 수정되었습니다.');

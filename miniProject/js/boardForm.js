@@ -42,7 +42,7 @@ window.onload = async function() {
       alert("내용은 최대 1500자까지 입력할 수 있습니다.");
       content.value = content.value.slice(0, 1500);
     }
-  })
+  });
 
   // 작성자 최대 길이 제한
   writer.addEventListener("input", function() {
@@ -50,7 +50,7 @@ window.onload = async function() {
       alert("이름은 최대 10자까지 입력할 수 있습니다.");
       writer.value = writer.value.slice(0, 10);
     }
-  })
+  });
 
   // 등록버튼 클릭
   regBtn.addEventListener('click', function(e) {
@@ -74,17 +74,17 @@ window.onload = async function() {
         title: document.getElementById('title').value,
         content: document.getElementById('content').value,
         writer: document.getElementById('writer').value
-    }
+    };
 
     postBoard(newData);
     alert('게시물이 등록되었습니다.');
     window.location.href = `./boardList.html`;
-  })
+  });
 
   // 돌아가기버튼 클릭
   returnBtn.addEventListener('click', function(e) {
     e.preventDefault();
 
     window.location.href = `./boardList.html`;
-  })
+  });
 }
