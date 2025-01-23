@@ -31,7 +31,7 @@ window.onload = async function() {
         boardList += `</tr>`;
         arr[i] = boardList;     // 배열에 추가
 
-        // 페이지 이동 바 생성
+        // 페이지 이동 바 생성 (한 페이지에 게시물 10개씩)
         if (i%10 == 0) {
             pageNumBar.innerHTML += `<button class="pageNum" id="page${i/10 + 1}"onClick="reply_click(${i/10 + 1})">${i/10 + 1}</button>`
         }
