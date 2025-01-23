@@ -27,7 +27,7 @@ window.onload = async function() {
         boardList += `<td id="titleText"><a href="./boardDetail.html?id=${data[i].boardId}">${data[i].title}</a></td>`;
         boardList += `<td class="writer">${data[i].writer}</td>`;
         boardList += `<td class="regDate">${data[i].regDate}</td>`;
-        boardList += `<td class="views">${data[i].views}</td>`
+        boardList += `<td class="views">${data[i].views}</td>`;
         boardList += `</tr>`;
         arr[i] = boardList;     // 배열에 추가
 
